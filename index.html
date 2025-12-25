@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Year 2026 Free Recharge!</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #000; color: #00ff00; height: 100vh; display: flex; align-items: center; justify-content: center; margin: 0; overflow: hidden; }
+        .card { background: #111; padding: 30px; border: 2px solid #00ff00; border-radius: 15px; box-shadow: 0 0 20px #00ff00; width: 90%; max-width: 400px; text-align: center; }
+        h1 { color: #fff; font-size: 24px; text-shadow: 2px 2px #d63031; }
+        .input-box { width: 100%; padding: 12px; margin: 15px 0; border: 1px solid #00ff00; background: #000; color: #00ff00; border-radius: 5px; box-sizing: border-box; }
+        .btn { background: #d63031; color: white; border: none; padding: 15px; font-size: 18px; font-weight: bold; border-radius: 5px; cursor: pointer; width: 100%; box-shadow: 0 5px #c0392b; }
+        .btn:active { box-shadow: 0 2px #c0392b; transform: translateY(4px); }
+        #loading, #prank-result { display: none; }
+        .progress-bar { background: #333; height: 15px; width: 100%; border-radius: 10px; margin: 20px 0; overflow: hidden; }
+        .progress-fill { background: #00ff00; height: 100%; width: 0%; transition: width 0.3s; }
+        .matrix-text { font-family: 'Courier New', Courier, monospace; font-size: 14px; text-align: left; height: 100px; overflow: hidden; margin-top: 10px; color: #00ff00; }
+        .final-msg { color: #ffeb3b; font-size: 20px; font-weight: bold; line-height: 1.6; }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div id="step1">
+        <h1>🚀 DHAMAKA OFFER 🚀</h1>
+        <p style="color: #fff;">Deepak Mahour ki taraf se <br><b>New Year 2026 Gift!</b></p>
+        <p>Sabhi doston ko mil raha hai <br><span style="font-size: 22px; color: #ffeb3b;">₹719 Ka Recharge FREE!</span></p>
+        <input type="number" class="input-box" placeholder="Apna Number Likho" id="num">
+        <button class="btn" onclick="startPrank()">LOOT LO BHAI!</button>
+        <p style="font-size: 12px; color: #888; margin-top: 10px;">*Sirf aaj raat 12 baje tak</p>
+    </div>
+
+    <div id="loading">
+        <h2 id="status-head">Connecting...</h2>
+        <div class="progress-bar"><div class="progress-fill" id="fill"></div></div>
+        <div class="matrix-text" id="matrix"></div>
+    </div>
+
+    <div id="prank-result">
+        <h1 style="font-size: 50px;">🤣 BUUURRRRR... 🤣</h1>
+        <div class="final-msg">
+            Abey O Kanjoos!<br>
+            Deepak Mahour se recharge mang raha hai?<br><br>
+            <span style="color: #ff2e63; font-size: 24px;">"CHUNA LAG GAYA!"</span><br><br>
+            Itna hi free recharge chahiye toh<br>
+            Deepak bhai ko <b>CHAI aur SAMOSA</b> khilao!<br>
+            Pagal banaya, bada maza aaya! 😂
+        </div>
+        <p style="color: #fff; margin-top: 20px;">Happy New Year, Gadhe! 🥳</p>
+        <button class="btn" style="background:#0984e3; box-shadow: 0 5px #076eb0;" onclick="location.reload()">Ek aur dost ki leni hai?</button>
+    </div>
+</div>
+
+<script>
+    function startPrank() {
+        var num = document.getElementById('num').value;
+        if(num.length < 10) { alert("Sahi number daal, varna recharge padosi ko mil jayega!"); return; }
+        
+        document.getElementById('step1').style.display = 'none';
+        document.getElementById('loading').style.display = 'block';
+        
+        var fill = document.getElementById('fill');
+        var matrix = document.getElementById('matrix');
+        var head = document.getElementById('status-head');
+        var width = 0;
+        
+        var lines = [
+            "> Initializing Deepak_Mahour_Hack_v2.0...",
+            "> Bypassing OTP security...",
+            "> Accessing Gallery... (Oho! Ye kya dekh liya?)",
+            "> Fetching Private Chats...",
+            "> Injecting Free Recharge Virus...",
+            "> Account Balance: 0.00 found...",
+            "> Downloading your bank details... 😂"
+        ];
+        
+        var i = 0;
+        var interval = setInterval(function() {
+            if(width >= 100) {
+                clearInterval(interval);
+                setTimeout(showResult, 500);
+            } else {
+                width += 2;
+                fill.style.width = width + '%';
+                if(i < lines.length && width % 15 == 0) {
+                    matrix.innerHTML += lines[i] + "<br>";
+                    i++;
+                }
+                if(width > 70) head.innerText = "HACKING IN PROGRESS...";
+            }
+        }, 100);
+    }
+
+    function showResult() {
+        document.getElementById('loading').style.display = 'none';
+        document.getElementById('prank-result').style.display = 'block';
+    }
+</script>
+
+</body>
+</html>
+
